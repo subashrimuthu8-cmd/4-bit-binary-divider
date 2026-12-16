@@ -1,6 +1,6 @@
 # 4-bit-binary-divider
-## Reg No: 212226370004
-## Name: SANTHOSH P
+## Reg No: 212226370006
+## Name: SUBASHRI M
 ## EXPT. NO. :6 DESIGN A 4-BIT BINARY DIVIDER USING VERILOG
 ## Aim:
 To design, implement, and simulate a 4-bit binary divider using Verilog
